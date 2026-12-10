@@ -1,0 +1,19 @@
+# PacthSieve Antigravity Rules
+
+## 1. Module & Runtime Strictness
+- Always use Node.js ES Modules (`import`/`export`). Never use `require()` or `module.exports`.
+- Always include `.js` extensions on relative imports in backend files (e.g., `import { env } from "../config/env.js"`).
+- Follow the Modular Monolith structure strictly. Never import a module's internal helpers from another module; only import from its service, model, or route entry points.
+- Never install extra frameworks (no LangChain, no LlamaIndex, no Redux, no TypeScript migration). Use the official `openai`, `@pinecone-database/pinecone`, `@modelcontextprotocol/sdk`, `minisearch`, and `zod` packages directly.
+
+## 2. AI & Security Boundaries
+- Never pass raw user contract text straight into a system prompt. Always wrap untrusted clause text inside `<contract_clause id="...">...</contract_clause>` tags.
+- Keep Layer 2 Intent Router strictly tool-less (`tools` must NOT be passed to OpenAI).
+- Every OpenAI Structured Output Zod schema must avoid `.optional()` — always use `.nullable()` for absent fields.
+- Every LLM call inside the Agent Harness must be wrapped with `AbortController` timeout (`withTimeout`) and logged via `recordStepTrace` (MongoDB + Langfuse).
+- Always run `redactSensitiveOutput()` before saving or returning final HITL negotiation emails.
+
+## 3. Coding Style & Scope Control
+- Keep edits scoped strictly to the current Implementation Step (1–2 files at a time). Do not refactor unrelated files.
+- Write simple, readable async/await functions with explicit error handling and HTTP status codes.
+- Keep React components minimal with clean Tailwind CSS classes — no heavy UI libraries or unnecessary animations.

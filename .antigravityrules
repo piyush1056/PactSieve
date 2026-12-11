@@ -1,4 +1,4 @@
-# PacthSieve Antigravity Rules
+# PactSieve Antigravity Rules
 
 ## 1. Module & Runtime Strictness
 - Always use Node.js ES Modules (`import`/`export`). Never use `require()` or `module.exports`.

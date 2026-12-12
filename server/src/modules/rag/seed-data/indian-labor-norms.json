@@ -1,0 +1,170 @@
+[
+{
+"id": "ICA-SEC74-01",
+"title": "Service Bond Liquidated Damages vs Arbitrary Penalty Recovery",
+"category": "BOND_PENALTY",
+"text": "This is a binding statutory provision under Sections 73 and 74 of the Indian Contract Act, 1872. Even when an employment bond specifies a fixed lump-sum penalty for early exit, an employer cannot automatically recover an arbitrary punitive amount. As established in Fateh Chand v. Balkishan Das, courts award only reasonable compensation not exceeding the stipulated sum, reflecting actual quantifiable losses such as specialized external training or direct onboarding expenses. Routine on-the-job induction rarely justifies steep bond amounts. For HR negotiation, politely request capping bond liability to documented third-party training costs with monthly pro-rata reduction over the bond tenure."
+},
+{
+"id": "ICA-BOND-02",
+"title": "Judicial Validity of Reasonable Minimum Service Employment Bonds",
+"category": "BOND_PENALTY",
+"text": "This is a binding judicial precedent under Sections 23, 27, and 74 of the Indian Contract Act, 1872. Minimum service bonds are not automatically illegal in India. In Subir Ghosh v. Indian Iron and Steel Co. Ltd. and the Supreme Court ruling in Vijaya Bank v. Prashant B. Narnaware (2025), courts upheld reasonable, proportionate liquidated damages clauses tied to genuine recruitment and training investments, provided they do not bar future employment. However, unconscionable bonds imposed on freshers or interns without substantial training remain legally vulnerable. Negotiate to remove zero-training bonds or request pro-rata amortization tied strictly to verifiable upskilling expenditure."
+},
+{
+"id": "BOND-CERT-03",
+"title": "Prohibition on Withholding Original Academic Certificates and Marksheets",
+"category": "BOND_PENALTY",
+"text": "This is a binding regulatory and judicial protection. Both University Grants Commission (UGC) notifications and All India Council for Technical Education (AICTE) norms strictly prohibit retaining students' original academic certificates or marksheets beyond verification. In employment contexts, Indian courts treat employer demands to surrender original degree certificates, marksheets, or passports as coercive security as unlawful and contrary to public policy under Section 23 of the Indian Contract Act, 1872. Employers may inspect originals during onboarding verification and keep photocopies only. For HR negotiation, firmly decline submitting original documents and offer self-attested copies or verified DigiLocker records instead."
+},
+{
+"id": "BOND-RELV-04",
+"title": "Relieving Letter and Experience Certificate Withholding Legal Norms",
+"category": "BOND_PENALTY",
+"text": "This combines contractual law with a standard Indian tech industry benchmark. No uniform central Indian statute mandates a specific relieving letter format, so issuance depends largely on the employment agreement and HR exit policy. However, employers may only pause exit clearance for genuinely pending asset handover, incomplete notice periods, or formal disciplinary inquiries, not to coerce payment of disputed, unquantified bond penalties. Indian courts recognize that absence of a relieving letter does not legally bar joining another employer. Politely ask HR to specify objective exit clearance timelines in the offer letter and preserve written handover receipts."
+},
+{
+"id": "ICA-SEC27-01",
+"title": "Post-Employment Non-Compete Clauses Void Under Section 27",
+"category": "NON_COMPETE",
+"text": "This is a binding statutory provision under Section 27 of the Indian Contract Act, 1872. Every contractual term restraining a person from exercising a lawful profession, trade, or business is void to that extent, with the sole statutory exception of selling business goodwill. Unlike US or UK law, Indian courts do not apply a reasonableness test to save post-termination non-compete clauses; even brief or geographically narrow bans on joining competitors after exit are unenforceable, as affirmed in Superintendence Company of India v. Krishan Murgai and Percept D'Mark v. Zaheer Khan. Politely ask HR to remove post-exit non-compete wording and rely on confidentiality obligations."
+},
+{
+"id": "ICA-EXCL-02",
+"title": "During-Employment Exclusivity Covenants vs Post-Termination Restraints",
+"category": "NON_COMPETE",
+"text": "This is a binding judicial precedent established by the Supreme Court of India. In Niranjan Shankar Golikari v. Century Spinning & Mfg. Co. Ltd., the Court drew a sharp line between negative covenants operating during active employment and those extending beyond exit. Requiring exclusive full-time service and prohibiting work for competitors during the active contract tenure is legally valid and does not violate Section 27 of the Indian Contract Act, 1872. Once employment ends, however, restraints on future employment become void under Percept D'Mark v. Zaheer Khan. Confirm with HR that exclusivity restrictions terminate strictly on your last working day."
+},
+{
+"id": "ICA-NONSOL-03",
+"title": "Non-Solicitation Covenants Distinguished From Void Non-Compete Clauses",
+"category": "NON_COMPETE",
+"text": "This is a binding judicial principle interpreting Section 27 of the Indian Contract Act, 1872. Unlike post-termination non-compete bans, reasonably drafted non-solicitation clauses barring former employees from actively poaching company clients or colleagues for a limited period are generally viewed favorably by Indian courts, as seen in Wipro Ltd. v. Beckman Coulter International S.A.. Such covenants remain valid only when they prohibit active inducement rather than restricting clients or employees from voluntarily switching on their own. During HR negotiation, request limiting non-solicitation duration to 6 to 12 months and restricting scope strictly to clients or teammates you directly worked with."
+},
+{
+"id": "ICA-GARDEN-04",
+"title": "Garden Leave Clauses and Paid Notice Period Enforceability",
+"category": "NON_COMPETE",
+"text": "This is a binding judicial precedent under Section 27 of the Indian Contract Act, 1872. A garden leave clause requires a resigning employee to stay away from active duties and refrain from joining a competitor while receiving remuneration. In VFS Global Services Pvt. Ltd. v. Suprit Roy, the Bombay High Court held that garden leave operating after employment ceases is void as an unlawful restraint of trade. Garden leave is enforceable only while the employee remains on active company payroll during the contractual notice period. Negotiate to confirm garden leave runs strictly within the notice period with full fixed salary and benefits."
+},
+{
+"id": "NORM-NOTICE-01",
+"title": "Standard Indian Tech and Startup Notice Period Benchmarks",
+"category": "NOTICE_PERIOD",
+"text": "This is a standard Indian tech industry benchmark rather than a statutory ceiling. Across Indian product companies, funded startups, and global capability centers, typical notice periods are 15 to 30 days for interns or probationers and 30 to 60 days for confirmed software engineers. By contrast, large Indian IT services and consulting firms frequently mandate 90-day notice periods, which heavily restricts lateral job switches because hiring managers prefer candidates available within 30 to 60 days. Freshers and engineers reviewing a 90-day clause at a startup or product firm should politely benchmark against the 30 to 60 day industry norm before signing."
+},
+{
+"id": "NORM-ASYM-02",
+"title": "Asymmetric Employer and Employee Notice Period Fairness Norms",
+"category": "NOTICE_PERIOD",
+"text": "This reflects a standard Indian tech industry benchmark combined with state statutory floors. Some offer letters impose a 90-day notice period on the employee while allowing the employer to terminate on 7 to 15 days' notice. While private employment contracts under Indian law are not automatically void solely for asymmetric terms, unilateral short employer notice violates fair product-tech hiring norms and may breach State Shops and Establishments Acts, which generally require 30 days' employer notice after qualifying service. For HR negotiation, politely request symmetrical, mutual notice periods so both employer and employee carry equal notice obligations."
+},
+{
+"id": "NORM-BUYOUT-03",
+"title": "Notice Period Buyout Discretion and Notice Pay Calculation",
+"category": "NOTICE_PERIOD",
+"text": "This is a standard Indian tech industry benchmark governed by contract terms. Many Indian offer letters state that notice period buyout is subject to sole management discretion, meaning an engineer cannot automatically buy out unserved notice days to join a new employer earlier. Additionally, some contracts compute notice pay recovery on Gross salary or annual CTC rather than Basic salary, inflating exit liability significantly. Fair Indian tech practice calculates notice pay symmetrically for both parties on Basic pay or pro-rata fixed monthly pay excluding variable bonuses. Politely ask HR to confirm the exact buyout formula and good-faith early release terms."
+},
+{
+"id": "STAT-SHOPS-04",
+"title": "State Shops and Establishments Act Minimum Notice Requirements",
+"category": "NOTICE_PERIOD",
+"text": "This is a binding statutory provision. State Shops and Establishments Acts across major Indian tech hubs such as Karnataka, Maharashtra, Delhi, Telangana, and Tamil Nadu were not repealed by the Four Labour Codes and continue to govern IT and commercial offices. Most state Acts mandate that an employer give at least 30 days' written notice or wages in lieu before terminating a regular employee who has completed the state-specified qualifying tenure, typically three to six months, except in cases of proven misconduct. Flag any offer letter allowing instant no-cause termination of confirmed staff without statutory notice pay."
+},
+{
+"id": "IP-COPY17-01",
+"title": "Employer IP Ownership Under Copyright and Patent Statutes",
+"category": "IP_ASSIGNMENT",
+"text": "This is a binding statutory framework governing employee intellectual property in India. Under Section 17(c) of the Copyright Act, 1957, the employer automatically becomes the first owner of copyright in software source code, documentation, and technical works created by an employee in the course of employment under a contract of service, unless agreed otherwise in writing. Conversely, the Patents Act, 1970 contains no automatic statutory employer-ownership rule, so companies rely on written contractual IP assignment clauses to claim inventions. Confirm with HR that written IP assignments strictly mirror work performed within the scope of your employment duties."
+},
+{
+"id": "IP-OVERBROAD-02",
+"title": "Overbroad 24/7 IP Clauses Claiming Personal Side Projects",
+"category": "IP_ASSIGNMENT",
+"text": "This is a standard Indian tech industry benchmark paired with contract interpretation principles. Many boilerplate offer letters include sweeping 24/7 IP assignment clauses claiming ownership of all software, inventions, or content created during employment, even personal open-source contributions, college research, or weekend side projects built strictly outside working hours without company laptops, code, or confidential data. Fair Indian product-tech contracts confine employer IP ownership to deliverables created during work hours, using company resources, or directly related to company business. Politely ask HR for a narrow written carve-out protecting unrelated personal open-source and hobby projects developed on personal hardware."
+},
+{
+"id": "IP-PRIOR-03",
+"title": "Declaring Prior and Background Intellectual Property Before Joining",
+"category": "IP_ASSIGNMENT",
+"text": "This is a standard Indian tech industry benchmark and critical contractual safeguard. Broad IP assignment agreements often contain clauses assigning or granting perpetual licenses over any pre-existing code or Background IP incorporated into workplace projects, creating legal ambiguity over a candidate's existing GitHub repositories, college capstone software, published libraries, or independent SaaS prototypes. Reputable Indian startups and multinational tech firms routinely attach a Prior IP or Background IP Disclosure Schedule to onboarding paperwork. Before signing, politely request a Background IP exhibit where you list your pre-existing personal projects and commit not to merge proprietary personal code into company repositories."
+},
+{
+"id": "IP-MOON-04",
+"title": "Moonlighting Restrictions and Dual Employment Rules in India",
+"category": "IP_ASSIGNMENT",
+"text": "This distinguishes binding statutory limits from contractual employment rules. Statutory prohibitions on double employment historically applied specifically to factory workers under Section 60 of the Factories Act, 1948 (subsumed into the OSH Code, 2020) and certain State Shops and Establishments restrictions against overlapping shift work. For Indian IT engineers, anti-moonlighting rules are enforced primarily through during-employment exclusivity clauses, which are legally enforceable under Niranjan Shankar Golikari. Secret paid freelance gigs or competing side jobs constitute valid grounds for dismissal. Politely seek written HR consent if you maintain non-competing teaching, hackathon mentoring, or unpaid open-source roles."
+},
+{
+"id": "CTC-INHAND-01",
+"title": "Difference Between Headline CTC and Net In-Hand Salary",
+"category": "COMPENSATION_CTC",
+"text": "This combines a standard Indian tech industry benchmark with a binding statutory wage rule. Cost to Company (CTC) reflects total employer expenditure, not monthly take-home pay, because companies frequently bundle employer Provident Fund, notional gratuity, health insurance premiums, one-time joining bonuses, and unvested ESOPs into headline CTC. Furthermore, under Section 2(y) of the Code on Wages, 2019 (effective 21 November 2025), if excluded allowances exceed 50 percent of total remuneration, the excess is added back to statutory wages, increasing PF and gratuity bases while slightly reducing monthly cash. Always ask HR for an exact monthly fixed versus variable salary breakup."
+},
+{
+"id": "CTC-VAR-02",
+"title": "Variable Pay Discretion and Sign-On Bonus Clawback Limits",
+"category": "COMPENSATION_CTC",
+"text": "This reflects a standard Indian tech industry benchmark alongside Section 74 of the Indian Contract Act, 1872. Indian tech offer letters routinely embed 10 to 20 percent performance-linked variable pay or joining bonuses into CTC subject to sole management discretion and forfeiture if the employee is serving notice on payout date. Sign-on bonus clawbacks requiring full repayment upon leaving within 12 to 24 months can impose unfair tax loss when companies claw back gross pre-tax figures instead of net post-tax receipts. Politely negotiate for pro-rata monthly clawback reduction over 12 months and explicit net-of-tax recovery terms."
+},
+{
+"id": "CTC-EPF-03",
+"title": "Employer Provident Fund Contributions Included Inside Headline CTC",
+"category": "COMPENSATION_CTC",
+"text": "This combines a binding statutory provision with a common Indian tech industry convention. Under the Employees' Provident Funds framework—historically the EPF and Miscellaneous Provisions Act, 1952, now consolidated under the Code on Social Security, 2020 (effective 21 November 2025)—both employer and employee generally contribute 12 percent of applicable PF wages. Although employer PF is legally the employer's statutory obligation, Indian tech firms routinely deduct Employer PF out of headline CTC alongside the employee's 12 percent deduction. Ask HR whether PF contributions are capped at the statutory wage ceiling or calculated on full Basic salary before estimating take-home pay."
+},
+{
+"id": "CTC-GRAT-04",
+"title": "Statutory Gratuity Five-Year Eligibility vs Notional CTC Inclusion",
+"category": "COMPENSATION_CTC",
+"text": "This is a binding statutory provision paired with an Indian tech compensation quirk. Under the Payment of Gratuity Act, 1972—now consolidated into the Code on Social Security, 2020 effective 21 November 2025—gratuity equals 15 days' last-drawn wages per completed year of service and is legally payable to regular permanent employees only after five years of continuous service, whereas fixed-term employees qualify after one year. Many Indian IT firms still show notional gratuity inside headline CTC even though most software engineers switch jobs within two to three years. Discount notional gratuity when comparing competing offers, and confirm permanent versus fixed-term status."
+},
+{
+"id": "CTC-INTERN-05",
+"title": "Unpaid Internships vs Statutory Apprenticeship Minimum Stipend Rules",
+"category": "COMPENSATION_CTC",
+"text": "This distinguishes binding apprenticeship law from non-statutory internship norms. India has no standalone central Internship Act mandating stipends for brief, learning-focused academic internships, so unpaid internships are not per se illegal. However, registered apprentices under Section 13 of the Apprentices Act, 1961 must receive statutory minimum stipends, revised effective 11 September 2025 under the Apprenticeship (Amendment) Rules, 2025 to ₹12,300 monthly for graduate apprentices and ₹10,900 for diploma holders. Moreover, requiring full-time employee output without pay risks reclassification as employment under the Code on Wages, 2019, and charging interns fees to work is exploitative. Negotiate fair paid stipends and reject upfront deposits."
+},
+{
+"id": "PROB-DUR-01",
+"title": "Standard Probation Period Duration and Extension Industry Benchmarks",
+"category": "PROBATION_TERMINATION",
+"text": "This is a standard Indian tech industry benchmark rather than a rigid central statute. Indian software startups and multinational tech firms typically set probation periods between three and six months, paired with shorter notice periods of 7 to 15 days. Clauses permitting indefinite or automatic probation extensions without written performance evaluations fall below fair tech hiring norms and delay access to full leave, health benefits, and confirmation security. During HR negotiation, politely request a clearly defined 3 to 6 month probation window, a maximum single extension of up to 3 months backed by written feedback, and deemed confirmation if no extension notice is issued."
+},
+{
+"id": "PROB-TERM-02",
+"title": "Termination Rights During Probation vs Post-Confirmation Employment",
+"category": "PROBATION_TERMINATION",
+"text": "This reflects binding Indian employment jurisprudence and statutory termination rules. During probation, an employer holds wider latitude to end employment through a non-stigmatic termination simpliciter for unsatisfactory suitability by giving contractual probation notice or notice pay. Once confirmed as a permanent employee, termination without cause requires contractual notice—subject to State Shops and Establishments Act statutory floors—and, for employees classified as workers under the Industrial Relations Code, 2020 (effective November 2025), retrenchment notice and compensation of 15 days' average pay per completed year. Ask HR to document objective confirmation criteria and guarantee notice pay during probation."
+},
+{
+"id": "PROB-CAUSE-03",
+"title": "Vague Termination for Cause Definitions and Due Process",
+"category": "PROBATION_TERMINATION",
+"text": "This is a binding legal principle rooted in Indian labour jurisprudence and natural justice. Termination for cause strips an employee of notice period pay, bonus eligibility, and severance benefits. Offer letters that define cause vaguely as unsatisfactory performance, loss of confidence, or any minor policy breach give employers unchecked leverage to avoid notice pay. Under Indian labour law and judicial principles of natural justice, dismissal for misconduct requires demonstrable wrongdoing, written notice of charges, and a fair opportunity to respond. Politely request narrowing cause to fraud, willful misconduct, or material breach with a written cure period for minor lapses."
+},
+{
+"id": "PROB-FNF-04",
+"title": "Unauthorized Salary Deductions and Two-Day Final Settlement Rule",
+"category": "PROBATION_TERMINATION",
+"text": "This is a binding statutory provision under the Code on Wages, 2019, which took effect on 21 November 2025 across all salary brackets without any wage ceiling. Employers cannot impose arbitrary salary fines or unilateral deductions; only legally authorized deductions under the Code are permitted, subject to statutory caps. Crucially, Section 17(2) of the Code on Wages mandates paying all due wages within two working days upon an employee's resignation, dismissal, or termination. This directly contradicts legacy corporate clauses delaying Full and Final (FnF) settlements for 45 to 60 days. Politely flag prolonged FnF timelines and request alignment with statutory wage timelines."
+},
+{
+"id": "DISP-JURIS-01",
+"title": "Unilateral Exclusive Jurisdiction Clauses for Remote Tech Employees",
+"category": "OTHER",
+"text": "This is a binding legal principle under Section 28 of the Indian Contract Act, 1872 and Section 20 of the Code of Civil Procedure, 1908. While agreements completely barring legal remedies are void under Section 28, Indian Supreme Court precedent (such as A.B.C. Laminart Pvt. Ltd. v. A.P. Agencies) permits parties to confer exclusive jurisdiction on one court, provided that court already has territorial competence where the contract was signed, performed, or the employer operates. However, forcing remote or outstation freshers to litigate exclusively in a distant headquarters city creates severe cost friction. Politely request jurisdiction aligned with your primary work location or virtual dispute resolution."
+},
+{
+"id": "CONT-MOD-02",
+"title": "Unilateral Modification of Core Employment Terms Without Consent",
+"category": "OTHER",
+"text": "This is a binding principle of Indian contract law under consensus ad idem and Section 62 of the Indian Contract Act, 1872. Offer letters frequently state that the company reserves the right to amend employment terms or policies at any time without prior notice. While employers may legitimately update general administrative policies like leave workflows, IT security, or dress codes, unilateral alteration of core contractual terms—such as fixed compensation, notice period, or job role—to an employee's detriment is legally unenforceable without mutual written consent. Politely ask HR to clarify that policy updates will not adversely modify core compensation or notice terms."
+},
+{
+"id": "DISP-ARB-03",
+"title": "Mandatory Arbitration Seat, Unilateral Arbitrator Appointment, and Costs",
+"category": "OTHER",
+"text": "This is a binding statutory and constitutional precedent under the Arbitration and Conciliation Act, 1996. Under Section 12(5) read with the Seventh Schedule and Section 18, confirmed by Perkins Eastman Architects DPC v. HSCC (India) Ltd. and the 2024 Supreme Court Constitution Bench ruling in Central Organisation for Railway Electrification v. ECI-SPIC-SMO-MCML (JV), clauses letting an employer unilaterally appoint a sole arbitrator or force selection from an employer-curated panel are legally invalid. Furthermore, expensive arbitration seats and equal fee-splitting deter freshers from asserting wage claims. Politely negotiate for mutual arbitrator appointment, virtual hearings, and employer-borne institutional costs."
+}
+]

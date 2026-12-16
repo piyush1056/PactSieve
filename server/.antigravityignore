@@ -1,0 +1,9 @@
+node_modules/
+package-lock.json
+server/src/modules/rag/seed-data/indian-labor-norms.json
+server/src/modules/rag/seed-data/bm25-index.json
+*.log
+*.pdf
+*.png
+*.jpg
+*.jpeg

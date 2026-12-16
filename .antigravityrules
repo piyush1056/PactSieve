@@ -17,3 +17,4 @@
 - Keep edits scoped strictly to the current Implementation Step (1–2 files at a time). Do not refactor unrelated files.
 - Write simple, readable async/await functions with explicit error handling and HTTP status codes.
 - Keep React components minimal with clean Tailwind CSS classes — no heavy UI libraries or unnecessary animations.
+- Do NOT read or inspect files inside `server/src/modules/rag/` (seed data, scripts, or BM25 helpers) unless the current step explicitly modifies the RAG module.

@@ -4,6 +4,7 @@ import mongoose from "mongoose";
 import fs from "node:fs/promises";
 import path from "node:path";
 import authRoutes from "./modules/auth/auth.routes.js";
+import uploadRoutes from "./modules/ingestion/upload.routes.js";
 
 const app = express();
 
@@ -11,6 +12,7 @@ app.use(cors());
 app.use(express.json({ limit: "2mb" }));
 
 app.use("/api/auth", authRoutes);
+app.use("/api/ingestion", uploadRoutes);
 
 app.get("/api/health", (req, res) => {
   const db = mongoose.connection.readyState === 1 ? "connected" : "disconnected";

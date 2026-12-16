@@ -72,6 +72,8 @@ Thumbs.db
 tmp/
 temp/
 *.tmp
+test-offer.pdf
+*.pdf
 
 # =========================
 # Databases

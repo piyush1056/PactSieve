@@ -33,7 +33,10 @@ export function sanitizeIds(rawText) {
     (_, prefix) => `${prefix}[REDACTED_ID]`
   );
 
-  // 4. Isolated 11-18 digit blocks without currency symbols, commas, decimals, or date hyphens
+  // 4. Phone numbers with country code (e.g. +91 9876543210, +91-98765-43210, +919876543210)
+  replaceAndCount(/\+\d{1,3}[\s-]?(?:\d[\s-]?){9,11}\d\b/g, "[REDACTED_ID]");
+
+  // 5. Isolated 11-18 digit blocks without currency symbols, commas, decimals, or date hyphens
   replaceAndCount(/(?<![₹$,.\d-])\b\d{11,18}\b(?![,.\d-])/g, "[REDACTED_ID]");
 
   return { sanitizedText: text, maskedIdCount };

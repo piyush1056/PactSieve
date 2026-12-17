@@ -1,9 +1,10 @@
 import OpenAI from "openai";
-import { zodResponseFormat } from "openai/helpers/zod";
+import { zodTextFormat } from "openai/helpers/zod";
 import { PDFParse } from "pdf-parse";
 import { env } from "../../config/env.js";
 import { DocumentExtractionSchema } from "../../shared/schemas.js";
 import { AuditTask } from "../agent-harness/audit.models.js";
+import { wrapClauseXml } from "../guardrails/input.guard.js";
 
 const openai = new OpenAI({ apiKey: env.OPENAI_API_KEY });
 
@@ -54,53 +55,51 @@ async function extractTextFromPdf(buffer) {
 
 async function extractTextFromImage(buffer, mimeType) {
   const base64 = buffer.toString("base64");
-  const response = await openai.chat.completions.create({
+  const response = await openai.responses.create({
     model: env.OPENAI_INGESTION_MODEL,
-    temperature: 0,
-    messages: [
-      {
-        role: "system",
-        content:
-          "You are an OCR assistant. Extract all visible text from the provided employment offer letter or internship bond image verbatim, preserving paragraphs, headings, and numbers.",
-      },
+    store: false,
+    instructions:
+      "You are an OCR assistant. Extract all visible text from the provided employment offer letter or internship bond image verbatim, preserving paragraphs, headings, and numbers.",
+    input: [
       {
         role: "user",
         content: [
           {
-            type: "image_url",
-            image_url: {
-              url: `data:${mimeType};base64,${base64}`,
-            },
+            type: "input_text",
+            text: "Extract all text from this document image verbatim.",
+          },
+          {
+            type: "input_image",
+            image_url: `data:${mimeType};base64,${base64}`,
+            detail: "auto",
           },
         ],
       },
     ],
   });
 
-  return (response.choices[0]?.message?.content || "").trim();
+  return (response.output_text || "").trim();
 }
 
 async function extractClausesWithLlm(sanitizedText) {
-  const completion = await openai.chat.completions.parse({
+  const response = await openai.responses.parse({
     model: env.OPENAI_INGESTION_MODEL,
-    temperature: 0,
-    messages: [
-      {
-        role: "system",
-        content:
-          "You are a legal document parser for Indian tech offer letters and internship bonds. Classify the documentType, extract roleTitle if present, and split the contract into distinct clauses with sequential clauseIds (CL-01, CL-02, ...), category, verbatim rawText, and extractedNumbers.",
-      },
-      {
-        role: "user",
-        content: `<contract_clause id="document">\n${sanitizedText}\n</contract_clause>`,
-      },
-    ],
-    response_format: zodResponseFormat(DocumentExtractionSchema, "doc_extract"),
+    store: false,
+    instructions:
+      "You are a legal document parser for Indian tech offer letters and internship bonds. Classify the documentType, extract roleTitle if present, and split the contract into distinct clauses with sequential clauseIds (CL-01, CL-02, ...), category, verbatim rawText, and extractedNumbers.",
+    input: wrapClauseXml("document", sanitizedText),
+    text: {
+      format: zodTextFormat(DocumentExtractionSchema, "doc_extract"),
+    },
   });
 
-  const parsed = completion.choices[0]?.message?.parsed;
-  if (!parsed) {
-    throw new Error("Failed to extract structured clauses from document");
+  const refusalItem = response.output
+    ?.flatMap((item) => (item.type === "message" ? item.content || [] : []))
+    .find((part) => part.type === "refusal");
+
+  const parsed = response.output_parsed;
+  if (refusalItem || !parsed) {
+    throw new Error(refusalItem?.refusal || "Failed to extract structured clauses from document");
   }
   return parsed;
 }

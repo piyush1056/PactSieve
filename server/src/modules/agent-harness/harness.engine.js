@@ -3,9 +3,10 @@ import { zodTextFormat } from "openai/helpers/zod";
 import { env } from "../../config/env.js";
 import { RiskAuditOutputSchema } from "../../shared/schemas.js";
 import { AuditTask } from "./audit.models.js";
-import { wrapClauseXml } from "../guardrails/input.guard.js";
+import { runInputGuardrails, wrapClauseXml } from "../guardrails/input.guard.js";
 import { retrieveLegalContext } from "../rag/hybrid.service.js";
-import { callMcpTool } from "../mcp/mcp.client.js";
+import { NORMS_RESOURCE_URI } from "../mcp/clause.mcp.server.js";
+import { callMcpTool, readMcpResource } from "../mcp/mcp.client.js";
 import { compactContext, withSmartRetry, withTimeout } from "./harness.utils.js";
 
 const openai = new OpenAI({ apiKey: env.OPENAI_API_KEY, maxRetries: 0 });
@@ -121,8 +122,10 @@ export async function runAuditHarness(taskId, emitEvent = () => {}, deps = {}) {
   const emit = typeof emitEvent === "function" ? emitEvent : () => {};
   const {
     taskModel = AuditTask,
+    guardrailsFn = runInputGuardrails,
     ragFn = retrieveLegalContext,
     mcpToolFn = callMcpTool,
+    mcpResourceFn = readMcpResource,
     auditClauseFn = auditClauseWithLlm,
   } = deps;
 
@@ -165,8 +168,24 @@ export async function runAuditHarness(taskId, emitEvent = () => {}, deps = {}) {
       emit({ stage: "PARSING", status: "PARSING", clauseCount: task.clauses.length });
     }
 
-    // 2. AUDITING: Hybrid RAG + LLM structured audit per clause
+    // 2. Input Guardrails + AUDITING: Hybrid RAG + LLM structured audit per clause
     if (stepRank < STEP_ORDER.AUDITING) {
+      const guardResult = await guardrailsFn(task.rawExtractedText);
+      if (!guardResult.allowed) {
+        task.status = "BLOCKED";
+        task.checkpoints.errorMessage = guardResult.reason;
+        task.checkpoints.updatedAt = new Date();
+        await task.save();
+
+        emit({
+          stage: "BLOCKED",
+          status: "BLOCKED",
+          message: guardResult.reason,
+          flags: guardResult.flags,
+        });
+        return task;
+      }
+
       task.status = "AUDITING";
       task.checkpoints.errorMessage = null;
       task.checkpoints.updatedAt = new Date();
@@ -225,6 +244,8 @@ export async function runAuditHarness(taskId, emitEvent = () => {}, deps = {}) {
       await task.save();
 
       emit({ stage: "BENCHMARKING", status: "BENCHMARKING" });
+
+      await mcpResourceFn(NORMS_RESOURCE_URI);
 
       const roleLevel = inferRoleLevel(task);
       const inferredStipend = inferMonthlyStipendINR(task.rawExtractedText);

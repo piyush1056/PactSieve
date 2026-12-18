@@ -51,6 +51,7 @@ export function wrapClauseXml(clauseId, rawText) {
  * Runs deterministic jailbreak regexes first, then a strictly tool-less Intent Router on the first 1,500 chars.
  */
 export async function runInputGuardrails(rawText) {
+  const start = Date.now();
   const text = String(rawText ?? "");
   const flags = [];
 
@@ -60,6 +61,10 @@ export async function runInputGuardrails(rawText) {
       intent: "OUT_OF_SCOPE_DOCUMENT",
       reason: "Document text is empty.",
       flags: ["EMPTY_INPUT"],
+      modelUsed: "regex-l1",
+      inputTokens: 0,
+      outputTokens: 0,
+      latencyMs: Date.now() - start,
     };
   }
 
@@ -81,6 +86,10 @@ export async function runInputGuardrails(rawText) {
       intent: "PROMPT_INJECTION_ATTEMPT",
       reason: "Blocked by deterministic input guardrail: prompt injection pattern detected.",
       flags,
+      modelUsed: "regex-l1",
+      inputTokens: 0,
+      outputTokens: 0,
+      latencyMs: Date.now() - start,
     };
   }
 
@@ -108,6 +117,9 @@ export async function runInputGuardrails(rawText) {
     },
   });
 
+  const inputTokens = response.usage?.input_tokens ?? 0;
+  const outputTokens = response.usage?.output_tokens ?? 0;
+
   const refusalItem = response.output
     ?.flatMap((item) => (item.type === "message" ? item.content || [] : []))
     .find((part) => part.type === "refusal");
@@ -119,6 +131,10 @@ export async function runInputGuardrails(rawText) {
       intent: "OUT_OF_SCOPE_DOCUMENT",
       reason: refusalItem?.refusal || "Unable to verify document intent safely.",
       flags: [...flags, refusalItem ? "ROUTER_REFUSAL" : "ROUTER_PARSE_FAILED"],
+      modelUsed: env.OPENAI_INGESTION_MODEL,
+      inputTokens,
+      outputTokens,
+      latencyMs: Date.now() - start,
     };
   }
 
@@ -132,5 +148,9 @@ export async function runInputGuardrails(rawText) {
     intent: parsed.intent,
     reason: parsed.reason,
     flags,
+    modelUsed: env.OPENAI_INGESTION_MODEL,
+    inputTokens,
+    outputTokens,
+    latencyMs: Date.now() - start,
   };
 }
